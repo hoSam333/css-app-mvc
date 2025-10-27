@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="icons/fontawesome-free-7.1.0-web/css/all.min.css">
+    <link rel="stylesheet" href="styles/style.css">
+    
+    <title>MVC-team</title>
+
+</head>
+<body>
+    
+  <!-- start header -->
+    <header>
+        <nav>
+            <input type="checkbox" id="handleNav" style="display: none;">
+            
+            <div class="left">
+                <div>
+                    <img src="images/logo1.png" alt="">
+                </div>
+                <ul>
+                    <li>
+                        <a href="#">
+                            <span> Home </span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </a>
+                        <ol class="dropDown">
+                            <li>
+                                <a href="#"> Home 01 </a>
+                            </li>
+                            <li>
+                                <a href="#"> Home 03 </a>
+                            </li>
+                            <li>
+                                <a href="#"> Home 03 </a>
+                            </li>
+                        </ol>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <span> Movies </span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </a>
+                        <ol class="dropDown">
+                            <li>
+                                <a href="#">
+                                    <span> Movie Grid </span>
+                                    <i class="fa-solid fa-chevron-right"></i>
+                                </a>
+                                <ol class="dropDown sub">
+                                    <li>
+                                        <a href="#">Movie Grid</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">Movie Grid Full Width</a>
+                                    </li>
+                                </ol>
+                            </li>
+                            <li>
+                                <a href="#"> Movie List </a>
+                            </li>
+                            <li>
+                                <a href="#"> Movie Single </a>
+                            </li>
+                            <li>
+                                <a href="#"> Series Single </a>
+                            </li>
+                        </ol>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <span> Celebrations </span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <span> New </span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <span> Community </span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div class="right">
+                <ul>
+                    <li>
+                        <a href="#">
+                            <span>Page</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <span>Help</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <span>Page</span>
+                        </a>
+                    </li>
+                </ul>
+                <button class="btn"> sign up </button>
+            </div>
+            <label for="handleNav" class="menu-icon">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <div class="mobile-menu">
+                <div>
+                    <a href="#">
+                        <span> Home </span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </a>
+                    <div class="subDropdown">
+                        <a href="#"> Home 01 </a>
+                        <a href="#"> Home 03 </a>
+                        <a href="#"> Home 03 </a>
+                    </div>
+                </div>
+                <div>
+                    <a href="#">
+                        <span> movies </span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </a>
+                </div>
+                <div>
+                    <a href="#">
+                        <span> celebrities </span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </a>
+                </div>
+                <div>
+                    <a href="#">
+                        <span> news </span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </a>
+                </div>
+                <div>
+                    <a href="#">
+                        <span> community </span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </a>
+                </div>
+                <div>
+                    <a href="#">
+                        <span> pages </span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </a>
+                </div>
+                <div>
+                    <a href="#">
+                        <span> Help </span>
+                    </a>
+                </div>
+                <div>
+                    <a href="#">
+                        <span> LOG In </span>
+                    </a>
+                </div>
+                <button class="btn" style="width: 100%;"> sign up </button>
+
+            </div>
+        </nav>
+        <div class="search-con">
+            <select>
+                <option> Tv Show </option>
+                <option> Others </option>
+            </select>
+            <div class="search-box">
+                <input type="text" placeholder="Search for a movie, TV Show or celebrity that you are looking for">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+        </div>
+        <div class="follow">
+            <span> Follow Us : </span>
+            <div>
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-google-plus-g"></i>
+                <i class="fa-brands fa-youtube"></i>
+            </div>
+        </div>
+
+        <div class="hiddenOverlay">
+            <div class="slider">
+                <div class="container">
+                    <div class="card">
+                        <img src="images/slider1.jpg" alt="">
+                        <div class="data">
+                            <div>
+                                <b> Intersteller </b>
+                                <div>
+                                    <i class="fa-solid fa-star"></i>
+                                    <p>7.4 <sub>/10</sub> </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="images/slider2.jpg" alt="">
+                        <div class="data">
+                            <span> Active </span>
+                            <div>
+                                <b> Intersteller </b>
+                                <div>
+                                    <i class="fa-solid fa-star"></i>
+                                    <p>7.4 <sub>/10</sub> </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="images/slider3.jpg" alt="">
+                        <div class="data">
+                            <span> Comedy </span>
+                            <div>
+                                <b> Intersteller </b>
+                                <div>
+                                    <i class="fa-solid fa-star"></i>
+                                    <p>7.4 <sub>/10</sub> </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="images/slider4.jpg" alt="">
+                        <div class="data">
+                            <div>
+                                <span> Scl-fl </span>
+                                <span> Adventure </span>
+                            </div>
+                            <div>
+                                <b> Intersteller </b>
+                                <div>
+                                    <i class="fa-solid fa-star"></i>
+                                    <p>7.4 <sub>/10</sub> </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                
+                </div>
+                <div class="container">
+                    <div class="card">
+                        <img src="images/slider1.jpg" alt="">
+                        <div class="data">
+                            <span> Scl-fl </span>
+                            <div>
+                                <b> Intersteller </b>
+                                <div>
+                                    <i class="fa-solid fa-star"></i>
+                                    <p>7.4 <sub>/10</sub> </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="images/slider2.jpg" alt="">
+                        <div class="data">
+                            <span> Active </span>
+                            <div>
+                                <b> Intersteller </b>
+                                <div>
+                                    <i class="fa-solid fa-star"></i>
+                                    <p>7.4 <sub>/10</sub> </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="images/slider3.jpg" alt="">
+                        <div class="data">
+                            <span> Comedy </span>
+                            <div>
+                                <b> Intersteller </b>
+                                <div>
+                                    <i class="fa-solid fa-star"></i>
+                                    <p>7.4 <sub>/10</sub> </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="images/slider4.jpg" alt="">
+                        <div class="data">
+                            <div>
+                                <span> Scl-fl </span>
+                                <span> Adventure </span>
+                            </div>
+                            <div>
+                                <b> Intersteller </b>
+                                <div>
+                                    <i class="fa-solid fa-star"></i>
+                                    <p>7.4 <sub>/10</sub> </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                
+                </div>
+            </div>
+        </div>
+
+    </header>
+  <!-- end header -->
+
+
+
+  <!-- start main -->
+   <main>
+        <div class="first">
+            <div class="allSections">
+                <section class="one">
+                    <div class="sec-heading">
+                        <b>in theater</b>
+                        <a href="#">View All <i class="fa-solid fa-chevron-right"></i></a>
+                    </div>
+                    <div class="btns">
+                        <p> #Popular </p>
+                        <p> #Comming Soon </p>
+                        <p> #Top rated </p>
+                        <p> #Most Reviewed </p>
+                    </div>
+                    <div class="container">
+                        <div class="card">
+                            <img src="images/mv-item1.jpg" alt="">
+                            <div class="data">
+                                <div>
+                                    <b> Intersteller </b>
+                                    <div>
+                                        <i class="fa-solid fa-star"></i>
+                                        <p>7.4 <sub>/10</sub> </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="shadowButton">
+                                <button> Read More <i class="fa-solid fa-caret-right"></i> </button>
+                            </div>
+        
+                        </div>
+                        <div class="card">
+                            <img src="images/mv-item2.jpg" alt="">
+                            <div class="data">
+                                <div>
+                                    <b> Intersteller </b>
+                                    <div>
+                                        <i class="fa-solid fa-star"></i>
+                                        <p>7.4 <sub>/10</sub> </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="shadowButton">
+                                <button> Read More <i class="fa-solid fa-caret-right"></i> </button>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <img src="images/mv-item3.jpg" alt="">
+                            <div class="data">
+                                <div>
+                                    <b> Intersteller </b>
+                                    <div>
+                                        <i class="fa-solid fa-star"></i>
+                                        <p>7.4 <sub>/10</sub> </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="shadowButton">
+                                <button> Read More <i class="fa-solid fa-caret-right"></i> </button>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <img src="images/mv-item4.jpg" alt="">
+                            <div class="data">
+                                <div>
+                                    <b> Intersteller </b>
+                                    <div>
+                                        <i class="fa-solid fa-star"></i>
+                                        <p>7.4 <sub>/10</sub> </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="shadowButton">
+                                <button> Read More <i class="fa-solid fa-caret-right"></i> </button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section class="one">
+                    <div class="sec-heading">
+                        <b>On Tv</b>
+                        <a href="#">View All <i class="fa-solid fa-chevron-right"></i></a>
+                    </div>
+                    <div class="btns">
+                        <p> #Popular </p>
+                        <p> #Comming Soon </p>
+                        <p> #Top rated </p>
+                        <p> #Most Reviewed </p>
+                    </div>
+                    <div class="container">
+                        <div class="card">
+                            <img src="images/mv-item5.jpg" alt="">
+                            <div class="data">
+                                <div>
+                                    <b> Intersteller </b>
+                                    <div>
+                                        <i class="fa-solid fa-star"></i>
+                                        <p>7.4 <sub>/10</sub> </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="shadowButton">
+                                <button> Read More <i class="fa-solid fa-caret-right"></i> </button>
+                            </div>
+        
+                        </div>
+                        <div class="card">
+                            <img src="images/mv-item6.jpg" alt="">
+                            <div class="data">
+                                <div>
+                                    <b> Intersteller </b>
+                                    <div>
+                                        <i class="fa-solid fa-star"></i>
+                                        <p>7.4 <sub>/10</sub> </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="shadowButton">
+                                <button> Read More <i class="fa-solid fa-caret-right"></i> </button>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <img src="images/mv-item7.jpg" alt="">
+                            <div class="data">
+                                <div>
+                                    <b> Intersteller </b>
+                                    <div>
+                                        <i class="fa-solid fa-star"></i>
+                                        <p>7.4 <sub>/10</sub> </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="shadowButton">
+                                <button> Read More <i class="fa-solid fa-caret-right"></i> </button>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <img src="images/mv-item8.jpg" alt="">
+                            <div class="data">
+                                <div>
+                                    <b> Intersteller </b>
+                                    <div>
+                                        <i class="fa-solid fa-star"></i>
+                                        <p>7.4 <sub>/10</sub> </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="shadowButton">
+                                <button> Read More <i class="fa-solid fa-caret-right"></i> </button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+            <aside>
+                <img src="images/ads1.png" alt="">
+                <div class="actors">
+                    <b> Spotlight Celebrities </b>
+                    <hr>
+                    <div class="actors-container">
+                        <div class="actor">
+                            <img src="images/ava1.jpg" alt="">
+                            <div>
+                                <b> Card Title </b>
+                                <p> Actor </p>
+                            </div>
+                        </div>
+                        <div class="actor">
+                            <img src="images/ava2.jpg" alt="">
+                            <div>
+                                <b> Card Title </b>
+                                <p> Actor </p>
+                            </div>
+                        </div>
+                        <div class="actor">
+                            <img src="images/ava3.jpg" alt="">
+                            <div>
+                                <b> Card Title </b>
+                                <p> Actor </p>
+                            </div>
+                        </div>
+                        <div class="actor">
+                            <img src="images/ava4.jpg" alt="">
+                            <div>
+                                <b> Card Title </b>
+                                <p> Actor </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+        </div>
+
+        <div class="second">
+            <div class="sec-heading">
+                <b>in theater</b>
+                <a href="#">View All <i class="fa-solid fa-chevron-right"></i></a>
+            </div>
+
+            <div class="vedio-container">
+                <iframe src="https://www.youtube.com/embed/w0qQkSuWOS8" frameborder="0"></iframe>
+                <div class="frames">
+                    <div class="container-cards">
+                        <div class="frame active">
+                            <img src="images/trailer2.jpg" alt="">
+                            <div>
+                                <b> Trailer Name : card Name </b>
+                                <p>2:37</p>
+                            </div>
+                        </div>
+                        <div class="frame">
+                            <img src="images/trailer3.png" alt="">
+                            <div>
+                                <b> Trailer Name : card Name </b>
+                                <p>2:37</p>
+                            </div>
+                        </div>
+                        <div class="frame">
+                            <img src="images/trailer4.png" alt="">
+                            <div>
+                                <b> Trailer Name : card Name </b>
+                                <p>2:37</p>
+                            </div>
+                        </div>
+                        <div class="frame">
+                            <img src="images/trailer5.jpg" alt="">
+                            <div>
+                                <b> Trailer Name : card Name </b>
+                                <p>2:37</p>
+                            </div>
+                        </div>
+                        <div class="frame">
+                            <img src="images/trailer6.jpg" alt="">
+                            <div>
+                                <b> Trailer Name : card Name </b>
+                                <p>2:37</p>
+                            </div>
+                        </div>
+                        <div class="frame">
+                            <img src="images/trailer7.jpg" alt="">
+                            <div>
+                                <b> Trailer Name : card Name </b>
+                                <p>2:37</p>
+                            </div>
+                        </div>
+                    </div>
+                    <i class="fa-solid sliders fa-chevron-up"></i>
+                    <i class="fa-solid sliders fa-chevron-down"></i>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="first">
+            <div class="left">
+                <img src="images/ads2.png" alt="">
+                <section class="latestNews">
+
+                    <div class="sec-heading">
+                        <b>Latest news</b>
+                    </div>
+
+                    <div class="news-container">
+                        <img src="images/blog-it1.jpg" alt="">
+                        <div>
+                            <b>Brie Larson to play first female white house candidate Victoria Woodull in Amazon film</b>
+                            <p>13 hours ago</p>
+                            <p>Exclusive: <span>Amazon Studios</span> has acquired Victoria Woodhull, with Oscar winning Room star <span>Brie Larson </span>polsed to produce, and play the first female candidate for the presidency of the United States. Amazon bought it in a pitch package deal. <span>Ben Kopit,</span> who wrote the Warner Bros film <span>Libertine</span> that has...</p>
+                        </div>
+                    </div>
+
+                </section>
+
+                <section class="blockBuster">
+                    <div class="sec-heading">
+                        <b>in theater</b>
+                        <a href="#"> see all movies News <i class="fa-solid fa-chevron-right"></i></a>
+                    </div>
+                    <div class="container-sec">
+                        <div>
+                            <b>Michael Shannon Frontrunner to play Cable in “Deadpool 2”</b>
+                            <p>13 hours ago</p>
+                        </div>
+                        <div>
+                            <b>Michael Shannon Frontrunner to play Cable in “Deadpool 2”</b>
+                            <p>13 hours ago</p>
+                        </div>
+                        <div>
+                            <b>Michael Shannon Frontrunner to play Cable in “Deadpool 2”</b>
+                            <p>13 hours ago</p>
+                        </div>
+                        <div>
+                            <b>Michael Shannon Frontrunner to play Cable in “Deadpool 2”</b>
+                            <p>13 hours ago</p>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+        </div>
+
+   </main>
+  <!-- end main -->
+
+</body>
+</html>
